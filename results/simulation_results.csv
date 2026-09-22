@@ -1,0 +1,2 @@
+day,daily_demand,daily_fulfilled,daily_unfulfilled,daily_production,cum_demand,cum_fulfilled,cum_unfulfilled,service_level,daily_transport_cost,daily_warehouse_cost,cum_transport_cost,cum_warehouse_cost,cum_total_cost,total_inventory,active_shipments,shipments_created
+1,1208796.0,484959.4666666667,723836.5333333333,6784.0,1208796.0,484959.4666666667,723836.5333333333,40.119215042626436,548.7364,3430844.643391502,548.7364,3430844.643391502,3431393.379791502,6579663.266666667,21,21
