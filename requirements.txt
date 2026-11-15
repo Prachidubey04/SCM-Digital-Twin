@@ -2,3 +2,5 @@ streamlit
 plotly
 pandas
 numpy
+gymnasium
+stable-baselines3

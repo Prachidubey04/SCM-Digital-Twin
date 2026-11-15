@@ -1,0 +1,18 @@
+Check,Dataset / Relationship,Count,Status,Interpretation
+Missing values,All 7 files,0,PASS,No missing values found.
+Exact duplicate rows,FreightRates.csv,3,CLEANED,Removed from cleaned copy; raw file preserved.
+Exact duplicate rows,Other 6 files,0,PASS,No exact duplicate rows found.
+Order weight <= 0,OrderList.csv,2,FLAG,Investigate; not deleted.
+Order quantity <= 0,OrderList.csv,0,PASS,No non-positive quantities.
+Order transit time < 0,OrderList.csv,0,PASS,No negative transit times.
+Freight rate < 0,FreightRates.csv,0,PASS,No negative freight rates.
+Freight transit time < 0,FreightRates.csv,0,PASS,No negative transit times.
+Service level missing in freight table,OrderList → FreightRates,1,FLAG,CRF appears in orders but not in FreightRates.
+Carrier missing in freight table,OrderList → FreightRates,1,FLAG,V44_3 appears in orders but not in FreightRates.
+Order plants missing in capacity table,OrderList → WhCapacities,0,PASS,All order plants have capacity records.
+Plant + Product missing,OrderList → ProductsPerPlant,0,PASS,All observed plant-product pairs are supported.
+Order plants missing in PlantPorts,OrderList → PlantPorts,0,PASS,All order plants have port relationships.
+Order plants missing in WhCosts,OrderList → WhCosts,0,PASS,All order plants have warehouse-cost records.
+Order plants missing in VmiCustomers,OrderList → VmiCustomers,7,FLAG,VMI is a specific relationship; not necessarily an error.
+Invalid dates,OrderList.csv,0,PASS,No invalid dates after parsing.
+Unique order dates,OrderList.csv,1,FLAG,Source dataset contains one date; do not artificially change it.
